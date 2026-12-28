@@ -13,7 +13,7 @@ tags:
 
 # kivmo-tts
 
-**[在线体验 kivmo-tts](https://huggingface.co/spaces/eieihihi/kivmo-tts)**　输入文字即可试听并下载 WAV，无需安装。支持 FP16 和 INT8，每次最多 200 字。
+**[在线体验 kivmo-tts](https://huggingface.co/spaces/eieihihi/kivmo-chinese-tts-100M)**　输入文字即可试听并下载 WAV，无需安装。支持 FP16 和 INT8，每次最多 200 字。
 
 **kivmo-tts 是一个能在 CPU 上离线朗读普通话的语音合成模型。** 约 4,931 万参数，提供 99.78 MB 的 FP16 原版和 50.85 MB 的 INT8 量化版。两版都内含声码器和发音词典。输入一段文字，选好风格和语速，就能生成 24 kHz 的 WAV 音频。
 
@@ -25,8 +25,8 @@ tags:
 
 | 版本 | 权重文件 | 文件大小 | 下载 |
 | --- | --- | ---: | --- |
-| FP16 原版 | `kivmo-tts.safetensors` | 99.78 MB | [Hugging Face](https://huggingface.co/eieihihi/kivmo-tts/resolve/main/kivmo-tts.safetensors) · [GitHub](https://raw.githubusercontent.com/ClarkWain/kivmo-tts/main/kivmo-tts.safetensors) |
-| INT8 量化版 | `kivmo-tts-int8.safetensors` | 50.85 MB | [Hugging Face](https://huggingface.co/eieihihi/kivmo-tts/resolve/main/kivmo-tts-int8.safetensors) · [GitHub](https://raw.githubusercontent.com/ClarkWain/kivmo-tts/main/kivmo-tts-int8.safetensors) |
+| FP16 原版 | `kivmo-tts.safetensors` | 99.78 MB | [Hugging Face](https://huggingface.co/eieihihi/kivmo-chinese-tts-100M/resolve/main/kivmo-tts.safetensors) · [GitHub](https://raw.githubusercontent.com/ClarkWain/kivmo-chinese-tts-100M/main/kivmo-tts.safetensors) |
+| INT8 量化版 | `kivmo-tts-int8.safetensors` | 50.85 MB | [Hugging Face](https://huggingface.co/eieihihi/kivmo-chinese-tts-100M/resolve/main/kivmo-tts-int8.safetensors) · [GitHub](https://raw.githubusercontent.com/ClarkWain/kivmo-chinese-tts-100M/main/kivmo-tts-int8.safetensors) |
 
 INT8 版的文件缩小了 **49.04%**。二维和三维权重按输出通道对称量化，每个通道保存一个 FP16 缩放系数。一维参数和词典保持原样。加载时权重还原为浮点数，沿用原有推理流程。主要收益是减少下载量和磁盘占用，运行内存和速度没有同比改善的保证。
 
@@ -51,7 +51,7 @@ INT8 版的文件缩小了 **49.04%**。二维和三维权重按输出通道对�
 
 ## 快速开始
 
-从 [GitHub](https://github.com/ClarkWain/kivmo-tts) 或 [Hugging Face](https://huggingface.co/eieihihi/kivmo-tts) 下载代码、`requirements.txt` 和所选权重。以下命令在仓库根目录运行。已在 Windows、Python 3.10、PyTorch 2.5.1 下验证。
+从 [GitHub](https://github.com/ClarkWain/kivmo-chinese-tts-100M) 或 [Hugging Face](https://huggingface.co/eieihihi/kivmo-chinese-tts-100M) 下载代码、`requirements.txt` 和所选权重。以下命令在仓库根目录运行。已在 Windows、Python 3.10、PyTorch 2.5.1 下验证。
 
 ```bash
 python -m pip install -r requirements.txt
