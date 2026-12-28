@@ -1,10 +1,15 @@
 from speak_j import KivmoTTS,write_audio,STYLE,SPEED,Path,torch,RATE
 from datetime import datetime
+from int8_weights import default_model
+import argparse
 torch.set_num_threads(4)
 base=Path(__file__).resolve().parent
+parser=argparse.ArgumentParser()
+parser.add_argument('--int8',action='store_true')
+weights=default_model(parser.parse_args().int8)
 names=['自然','聊天','新闻','朗读','主持','儿童故事','播报','惊喜','安慰','严肃']
-print("kivmo-tts · 本机朗读。按回车使用默认值，空文本退出。")
-model=KivmoTTS(base/'kivmo-tts.safetensors')
+print(f"{weights.name} · 本机朗读。按回车使用默认值，空文本退出。")
+model=KivmoTTS(weights)
 while True:
     text=input("输入文本 > ").strip()
     if not text:break

@@ -5,6 +5,7 @@ from contour import Relative,propose
 import json,lzma,os,argparse,wave,math
 import torch,numpy as np
 from safetensors import safe_open
+from int8_weights import read_weights, default_model
 from cadence import Cadence as Model, echo_positions
 from lexicon import Lexicon,language_word
 from sequence import STYLE,SPEED,encode_units,factors
@@ -37,9 +38,9 @@ class KivmoTTS:
             self.config=json.loads(f.metadata()['config'])
             self.lex=Lexicon(f.get_tensor('lex').numpy().tobytes())
             self.words=json.loads(lzma.decompress(f.get_tensor('words').numpy().tobytes()))
-            model={k[4:]:f.get_tensor(k) for k in f.keys() if k.startswith('tts.')}
-            voc={k[4:]:f.get_tensor(k) for k in f.keys() if k.startswith('voc.')}
-            rel={k[4:]:f.get_tensor(k) for k in f.keys() if k.startswith('rel.')}
+            model=read_weights(f,'tts.')
+            voc=read_weights(f,'voc.')
+            rel=read_weights(f,'rel.')
         self.relative=Relative()
         self.relative.load_state_dict(rel,strict=True)
         self.relative.eval().to(device)
@@ -177,13 +178,16 @@ def write_audio(path,y):
         f.writeframes((y.clip(-1,1)*32767).round().astype('<i2').tobytes())
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('text',nargs='?');p.add_argument('--model',type=Path,default=Path(__file__).with_name('kivmo-tts.safetensors'))
+    p.add_argument('text',nargs='?')
+    group=p.add_mutually_exclusive_group()
+    group.add_argument('--model',type=Path,help='Explicit FP16 or INT8 safetensors file')
+    group.add_argument('--int8',action='store_true',help='Use kivmo-tts-int8.safetensors')
     p.add_argument('--style',choices=STYLE,default='neutral');p.add_argument('--speed',choices=SPEED,default='normal')
     p.add_argument('--rate',type=float,default=1.);p.add_argument('--seed',type=int,default=85153)
     p.add_argument('--device',choices=['cuda','cpu'],default='cpu')
     p.add_argument('--out',type=Path,default=Path('kivmo-tts.wav'))
     a=p.parse_args();torch.set_num_threads(4)
-    s=KivmoTTS(a.model,a.device)
+    s=KivmoTTS(a.model or default_model(a.int8),a.device)
     y,info=s.synth(a.text or input('请输入文本\n'),style=a.style,speed=a.speed,rate=a.rate,seed=a.seed)
     write_audio(a.out,y);print(a.out,len(y)/RATE)
 
