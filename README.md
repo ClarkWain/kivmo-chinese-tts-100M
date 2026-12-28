@@ -13,7 +13,7 @@ tags:
 
 # kivmo-tts
 
-**[在线体验 kivmo-tts](https://huggingface.co/spaces/eieihihi/kivmo-chinese-tts-100M)**　输入文字即可试听并下载 WAV，无需安装。支持 FP16 和 INT8，每次最多 200 字。
+**[在线体验 kivmo-tts](https://huggingface.co/spaces/eieihihi/kivmo-tts)**　输入文字即可试听并下载 WAV，无需安装。支持 FP16 和 INT8，每次最多 200 字。
 
 **kivmo-tts 是一个能在 CPU 上离线朗读普通话的语音合成模型。** 约 4,931 万参数，提供 99.78 MB 的 FP16 原版和 50.85 MB 的 INT8 量化版。两版都内含声码器和发音词典。输入一段文字，选好风格和语速，就能生成 24 kHz 的 WAV 音频。
 
