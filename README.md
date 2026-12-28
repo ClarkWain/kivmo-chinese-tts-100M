@@ -13,7 +13,7 @@ tags:
 
 # Kivmo Chinese TTS 100M · V1
 
-**[▶ 听《雨停了》](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/reading.wav)**　·　[试听 V2](https://github.com/ClarkWain/kivmo-chinese-tts-100M-v2#试听)　·　[Hugging Face](https://huggingface.co/eieihihi/kivmo-chinese-tts-100M)
+**[▶ 听《雨停了》](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/reading.wav)**　·　[试听 V2](https://github.com/ClarkWain/kivmo-chinese-tts-100M-v2#试听)　·　[Hugging Face](https://huggingface.co/eieihihi/kivmo-chinese-tts-100M)
 
 **[在线体验 kivmo-tts](https://huggingface.co/spaces/eieihihi/kivmo-tts)**　输入文字即可试听并下载 WAV，无需安装。支持 FP16 和 INT8，每次最多 200 字。
 
@@ -36,20 +36,20 @@ INT8 版的文件缩小了 **49.04%**。二维和三维权重按输出通道对�
 
 > 你看，天边那颗星星又亮起来了！
 
-**惊喜**　[▶ FP16 · 3.00 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/surprise.wav)　[▶ INT8 · 3.02 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/int8/surprise.wav)
+**惊喜**　[▶ FP16 · 3.00 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/surprise.wav)　[▶ INT8 · 3.02 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/int8/surprise.wav)
 
-**安慰**　[▶ FP16 · 3.36 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/comfort.wav)　[▶ INT8 · 3.37 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/int8/comfort.wav)
+**安慰**　[▶ FP16 · 3.36 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/comfort.wav)　[▶ INT8 · 3.37 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/int8/comfort.wav)
 
 每一对样音使用相同的输入、风格、常速和随机种子（85153），由 CPU 直接合成，保留原始输出。点击 ▶ 可直接试听。需要原始文件时，可到 [样音目录](https://github.com/ClarkWain/kivmo-chinese-tts-100M/tree/main/samples) 下载 WAV。
 
 | 场景 | FP16 | INT8 | 输入文字 |
 | --- | ---: | ---: | --- |
-| 日常聊天 | [▶ 5.67 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/chat.wav) | [▶ 5.67 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/int8/chat.wav) | 姐姐，你先别关灯。爸爸说，今晚能从阳台上看见流星。 |
-| 儿童故事 | [▶ 9.22 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/kids.wav) | [▶ 9.25 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/int8/kids.wav) | 小狐狸蹲在岸边，突然听见有人喊它的名字。它竖起耳朵，那声音又从桥底下传了过来。 |
-| 新闻播报 | [▶ 5.54 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/news.wav) | [▶ 5.54 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/int8/news.wav) | 上半场比分是12:10，下半场将在19:30开始。 |
-| 散文朗读 | [▶ 6.77 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/reading.wav) | [▶ 6.79 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/int8/reading.wav) | 雨停了。屋檐上的水珠一颗一颗落下来，正好敲在窗台那只空花盆里。 |
-| 中英混读 | [▶ 3.42 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/neutral.wav) | [▶ 3.43 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/int8/neutral.wav) | 请打开 WiFi，把 PDF 文件发给我。 |
-| 候车广播 | [▶ 18.21 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/notice.wav) | [▶ 18.24 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@main/samples/int8/notice.wav) | 各位旅客，晚上好。受大雾影响，发往江州的列车改在12B站台检票，预计19:35发车。候车室在二楼，您可以乘电梯到达。带小朋友出行的旅客，请照看好孩子。祝您旅途愉快。 |
+| 日常聊天 | [▶ 5.67 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/chat.wav) | [▶ 5.67 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/int8/chat.wav) | 姐姐，你先别关灯。爸爸说，今晚能从阳台上看见流星。 |
+| 儿童故事 | [▶ 9.22 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/kids.wav) | [▶ 9.25 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/int8/kids.wav) | 小狐狸蹲在岸边，突然听见有人喊它的名字。它竖起耳朵，那声音又从桥底下传了过来。 |
+| 新闻播报 | [▶ 5.54 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/news.wav) | [▶ 5.54 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/int8/news.wav) | 上半场比分是12:10，下半场将在19:30开始。 |
+| 散文朗读 | [▶ 6.77 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/reading.wav) | [▶ 6.79 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/int8/reading.wav) | 雨停了。屋檐上的水珠一颗一颗落下来，正好敲在窗台那只空花盆里。 |
+| 中英混读 | [▶ 3.42 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/neutral.wav) | [▶ 3.43 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/int8/neutral.wav) | 请打开 WiFi，把 PDF 文件发给我。 |
+| 候车广播 | [▶ 18.21 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/notice.wav) | [▶ 18.24 秒](https://cdn.jsdelivr.net/gh/ClarkWain/kivmo-chinese-tts-100M@audio/samples/int8/notice.wav) | 各位旅客，晚上好。受大雾影响，发往江州的列车改在12B站台检票，预计19:35发车。候车室在二楼，您可以乘电梯到达。带小朋友出行的旅客，请照看好孩子。祝您旅途愉快。 |
 
 ## 快速开始
 
